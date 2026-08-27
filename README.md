@@ -75,6 +75,7 @@ resultElement.classList.add(
 );
 ```
 
+
 This allows the CSS to provide different styles for **Win, Lose, and Draw** results.
 
 ### 🔄 Reset Score
