@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissor</title>
+
+    <link rel="stylesheet" href="./styles/general.css">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/buttons.css">
+    <link rel="stylesheet" href="./styles/result.css">
+    <link rel="stylesheet" href="./styles/score.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+</head>
+
+<body>
+
+    <p class="header">Rock Paper Scissor</p>
+
+
+    <div class="buttons">
+
+        <button onclick="playGame('rock')" aria-label="Rock">
+            <img class="button-icon" src="./images/rock-emoji.png" alt="Rock">
+        </button>
+
+        <button onclick="playGame('paper')" aria-label="Paper">
+            <img class="button-icon" src="./images/paper-emoji.png" alt="Paper">
+        </button>
+
+        <button onclick="playGame('scissor')" aria-label="Scissor">
+            <img class="button-icon" src="./images/scissor-emoji.png" alt="Scissor">
+        </button>
+
+    </div>
+
+
+    <div class="result-container">
+
+        <div class="picks">
+            Choose Rock, Paper or Scissor
+        </div>
+
+        <div class="result">
+            MAKE YOUR MOVE!
+        </div>
+
+        <div class="score-container">
+
+            <p class="score">
+                Wins: 0 &nbsp; Ties: 0 &nbsp; Losses: 0
+            </p>
+
+            <div class="reset-button">
+                <button class="reset-score" type="button">
+                    Reset Score
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+
+        <p>
+            Made with ❤️ by
+            <span class="creator-name">Subha</span>
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://github.com/Subha-Nandi" target="_blank">
+                GitHub
+            </a>
+
+            <a href="YOUR_LINKEDIN_LINK" target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="YOUR_INSTAGRAM_LINK" target="_blank">
+                Instagram
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="./scripts/rock-paper-scissor.js"></script>
+
+
+</body>
+
+</html>
