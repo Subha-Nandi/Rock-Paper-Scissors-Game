@@ -65,10 +65,12 @@
         border-width: 1px;
     }
 
-    .moves {
-        width: 10%;
-        height: 10%;
-    }
+   .moves {
+    width: clamp(55px, 18vw, 90px);
+    height: clamp(55px, 18vw, 90px);
+    object-fit: contain;
+    flex-shrink: 0;
+}
 
     .result-container {
         width: 100%;
@@ -85,11 +87,11 @@
     }
 
     .picks {
-        width: 90%;
+        width: 100%;
 
         min-width: 0;
 
-        font-size: 16px;
+        font-size: 18px;
 
         margin-bottom: 20px;
     }
