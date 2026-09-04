@@ -4,7 +4,7 @@ A simple and interactive **Rock Paper Scissors** game built using **HTML, CSS, a
 
 ## 🔗 Live Demo
 
-**Live Website:** [t https://subha-nandi.github.io/Rock-Paper-Scissors-Game/](YOUR_LIVE_LINK)
+**Live Website:** [https://subha-nandi.github.io/Rock-Paper-Scissors-Game/](YOUR_LIVE_LINK)
 
 ---
 
