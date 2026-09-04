@@ -8,7 +8,7 @@
 
     gap: clamp(15px, 4vw, 40px);
 
-    margin: 20px auto 40px;
+    margin: 20px auto 10px;
 
     width: 100%;
     max-width: 1500px;
