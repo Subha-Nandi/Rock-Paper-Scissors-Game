@@ -1,7 +1,3 @@
-/* =================================
-   SCORE
-================================= */
-
 let score = JSON.parse(localStorage.getItem('score')) || {
     wins: 0,
     losses: 0,
@@ -89,10 +85,10 @@ function playGame(userMove) {
 
 
     if (result === 'win') {
-        resultElement.innerHTML = '🎉 YOU WIN!';
+        resultElement.innerHTML = '☠️ YOU WIN!';
     } 
     else if (result === 'lose') {
-        resultElement.innerHTML = '😢 YOU LOSE!';
+        resultElement.innerHTML = '💩 YOU LOSE!';
     } 
     else {
         resultElement.innerHTML = '🤝 IT\'S A DRAW!';
@@ -101,10 +97,6 @@ function playGame(userMove) {
     updateScore();
 }
 
-
-/* =================================
-   UPDATE SCORE
-================================= */
 
 function updateScore() {
 
@@ -155,7 +147,6 @@ document
         document.querySelector('.picks').innerHTML =
             'Choose Rock, Paper or Scissor';
     });
-
 
 
 
